@@ -1,37 +1,11 @@
 # react-native-simple-wifi-scanner
 
-Library to scan nearby Wi-Fi networks on Android
+Prototype d’une bibliothèque React Native destinée à la découverte de réseaux Wi-Fi sur Android. **Le scan Wi-Fi n’est pas exposé par le paquet actuel.** Le point d’entrée `src/index.tsx` et l’application d’exemple utilisent uniquement la fonction de démonstration `multiply` issue du squelette de bibliothèque.
 
-## Installation
+## Pour contribuer
 
+- `src/` : interface TypeScript du paquet.
+- `example/` : application React Native utilisée pour éprouver l’intégration.
+- `android/` et `ios/` : structure native du projet ; leur présence ne confirme pas une implémentation de scan.
 
-```sh
-npm install react-native-simple-wifi-scanner
-```
-
-
-## Usage
-
-
-```js
-import { multiply } from 'react-native-simple-wifi-scanner';
-
-// ...
-
-const result = multiply(3, 7);
-```
-
-
-## Contributing
-
-- [Development workflow](CONTRIBUTING.md#development-workflow)
-- [Sending a pull request](CONTRIBUTING.md#sending-a-pull-request)
-- [Code of conduct](CODE_OF_CONDUCT.md)
-
-## License
-
-MIT
-
----
-
-Made with [create-react-native-library](https://github.com/callstack/react-native-builder-bob)
+Consultez le [guide de contribution](CONTRIBUTING.md) et le [code de conduite](CODE_OF_CONDUCT.md). Licence [MIT](LICENSE). Squelette généré avec [create-react-native-library](https://github.com/callstack/react-native-builder-bob).
